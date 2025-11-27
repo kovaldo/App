@@ -1,1 +1,1 @@
-print ("Hellllooooooo")
+print ("часпамнргошлщ")
